@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="mika-ginting">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sambal Horas Pedas - Pedasnya Bikin Horas!</title>
+    <!-- Ikon Favicon di Tab Browser -->
+    <link rel="icon" href="##ICON-WEBSITE##">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #cc0000;
+            --dark-bg: #0a0a0a;
+            --accent-gold: #ffcc00;
+            --paper-light: #f4f1ea;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: white;
+            background-image: url('##BACKGROUND-TEKSTUR##'); /* Opsional: Tekstur hitam gelap */
+        }
+
+        /* Header & Nav */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background: rgba(0,0,0,0.9);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--primary-red);
+        }
+
+        .logo img {
+            height: 50px; /* Ukuran logo */
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .btn-order {
+            background: var(--primary-red);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(204, 0, 0, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 5%;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('##GAMBAR-HERO-UTAMA##');
+            background-size: cover;
+            background-position: center;
+            text-align: left;
+            min-height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 8vw, 70px);
+            color: var(--accent-gold);
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        /* Product Section */
+        .products-section {
+            background-color: var(--paper-light);
+            background-image: url('##TEKSTUR-KERTAS##');
+            color: #333;
+            padding: 60px 5%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #000;
+            text-transform: uppercase;
+            font-weight: 900;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            padding: 25px;
+            border: 2px solid var(--primary-red);
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: auto;
+            max-width: 180px;
+            margin-bottom: 15px;
+        }
+
+        .price-tag {
+            background: var(--primary-red);
+            color: white;
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 25px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            padding: 50px 5% 20px;
+            border-top: 4px solid var(--accent-gold);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            text-decoration: none;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="##logo-sambal-horas##" alt="Sambal Horas Pedas">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#level">Level Pedas</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+        <a href="##LINK-ORDER-WHATSAPP##" class="btn-order">
+            <i class="fas fa-shopping-cart"></i> ORDER SEKARANG
+        </a>
+    </header>
+
+    <section class="hero" id="beranda">
+        <h1>SAMBAL <br> HORAS PEDAS</h1>
+        <p style="font-size: 24px; color: white;">PEDASNYA BIKIN HORAS!</p>
+        <img src="##GAMBAR-BOTOL-HERO##" alt="Produk Unggulan" style="max-width: 400px; margin-top: 20px;">
+    </section>
+
+    <section class="products-section" id="produk">
+        <h2 class="section-title">-- PRODUK KAMI --</h2>
+        <div class="product-grid">
+            
+            <!-- Produk 1 -->
+            <div class="product-card">
+                <img src="##GAMBAR-PRODUK-1##" alt="Sambal Original">
+                <h3>SAMBAL KECEPEH ORIGINAL</h3>
+                <p>Rasa original yang pedas gurih, cocok untuk pecinta pedas.</p>
+                <div class="price-tag">Rp 18.000</div>
+                <br><br>
+                <a href="##LINK-ORDER-PRODUK-1##" style="color: var(--primary-red); font-weight: bold; text-decoration: none;">Beli Sekarang ></a>
+            </div>
+
+            <!-- Produk 2 -->
+            <div class="product-card">
+                <img src="##GAMBAR-PRODUK-2##" alt="Sambal Teri">
+                <h3>SAMBAL KECEPEH TERI</h3>
+                <p>Perpaduan teri kriuk dengan sambal khas yang nagih.</p>
+                <div class="price-tag">Rp 20.000</div>
+                <br><br>
+                <a href="##LINK-ORDER-PRODUK-2##" style="color: var(--primary-red); font-weight: bold; text-decoration: none;">Beli Sekarang ></a>
+            </div>
+
+            <!-- Produk 3 -->
+            <div class="product-card">
+                <img src="##GAMBAR-PRODUK-3##" alt="Sambal Cumi">
+                <h3>SAMBAL KECEPEH CUMI</h3>
+                <p>Cumi pilihan dengan sambal pedas gurih yang premium.</p>
+                <div class="price-tag">Rp 25.000</div>
+                <br><br>
+                <a href="##LINK-ORDER-PRODUK-3##" style="color: var(--primary-red); font-weight: bold; text-decoration: none;">Beli Sekarang ></a>
+            </div>
+
+            <!-- Produk 4 -->
+            <div class="product-card">
+                <img src="##GAMBAR-PRODUK-4##" alt="Sambal Andaliman">
+                <h3>SAMBAL KECEPEH ANDALIMAN</h3>
+                <p>Sensasi pedas getir unik khas rempah tanah Batak.</p>
+                <div class="price-tag">Rp 22.000</div>
+                <br><br>
+                <a href="##LINK-ORDER-PRODUK-4##" style="color: var(--primary-red); font-weight: bold; text-decoration: none;">Beli Sekarang ></a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="kontak">
+        <div class="footer-grid">
+            <div>
+                <h4 style="color: var(--accent-gold); margin-bottom: 15px;">HUBUNGI KAMI</h4>
+                <a href="##LINK-WA##" class="social-link">
+                    <i class="fab fa-whatsapp" style="color: #25d366; font-size: 24px;"></i> ##nomor-whatsaap##
+                </a>
+                <a href="##LINK-INSTAGRAM##" class="social-link">
+                    <i class="fab fa-instagram" style="color: #e4405f; font-size: 24px;"></i> ##username-instagram##
+                </a>
+            </div>
+            <div style="text-align: center;">
+                <h2 style="color: var(--accent-gold);">ORDER SEKARANG</h2>
+                <p>Pedasnya Bikin Horas!</p>
+                <a href="##LINK-ORDER-UTAMA##" class="btn-order" style="display: inline-block; margin-top: 15px;">KLIK DI SINI</a>
+            </div>
+        </div>
+        <div style="text-align: center; font-size: 12px; border-top: 1px solid #333; padding-top: 20px; color: #888;">
+            &copy; 2026 SAMBAL HORAS PEDAS - MIKA GINTING
+        </div>
+    </footer>
+
+</body>
+</html>
